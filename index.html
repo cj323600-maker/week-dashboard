@@ -230,7 +230,7 @@ label.tm{cursor:pointer}
 .tdl li span{flex:1;min-width:0;overflow-wrap:anywhere}
 .tdl li b{white-space:nowrap}
 .tdn{font-size:12px;color:#cfd0d7;margin:10px 0 0}
-@media(max-width:999px){.tds{grid-template-columns:repeat(2,minmax(0,1fr))}.tdl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:999px){.tds{grid-template-columns:repeat(2,minmax(0,1fr))}.tds>span>b{white-space:normal}.tds>span>b>small{display:inline-block;white-space:nowrap}.tdl{grid-template-columns:minmax(0,1fr)}}@media(min-width:1180px) and (max-width:1259px){.tds b{font-size:14.5px!important}.tds b small{font-size:11.5px}}
 .kpis.kd0{display:block}
 .kpis.kd0>.card{flex:none}
 .tbar{position:relative;height:20px;background:#393b46;border-radius:4px;overflow:hidden;min-width:220px}
